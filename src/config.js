@@ -2,7 +2,7 @@
 
 export const siteConfig = {
     // Global / General
-    defaultTheme: "Healthcare Analytics & GenAI",
+    defaultTheme: "Healthcare Analytics & Machine Learning",
 
     // Parallax Background Sequence
     heroBackground: {
@@ -81,14 +81,14 @@ export const siteConfig = {
         }
     ],
 
-    // Learning Paths Section
-    learningPaths: [
-        { title: "Animated Websites", description: "Learn to build immersive parallax experiences.", thumbnail: null },
-        { title: "AI Website Builders", description: "Accelerate development with AI tooling.", thumbnail: null },
-        { title: "Internal AI Tools", description: "Build assistants that scale your ops.", thumbnail: null },
-        { title: "AI App Development", description: "End-to-end full-stack AI integrations.", thumbnail: null },
-        { title: "Vibecoding for Hobbyists", description: "Casual coding powered by GenAI.", thumbnail: null }
-    ],
+    // // Learning Paths Section
+    // learningPaths: [
+    //     { title: "Animated Websites", description: "Learn to build immersive parallax experiences.", thumbnail: null },
+    //     { title: "AI Website Builders", description: "Accelerate development with AI tooling.", thumbnail: null },
+    //     { title: "Internal AI Tools", description: "Build assistants that scale your ops.", thumbnail: null },
+    //     { title: "AI App Development", description: "End-to-end full-stack AI integrations.", thumbnail: null },
+    //     { title: "Vibecoding for Hobbyists", description: "Casual coding powered by GenAI.", thumbnail: null }
+    // ],
 
     // Certifications Section
     certifications: [

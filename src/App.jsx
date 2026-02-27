@@ -6,7 +6,7 @@ import VerticalNav from './components/VerticalNav';
 import HeroParallax from './components/HeroParallax';
 import About from './components/About';
 import ProjectsGrid from './components/ProjectsGrid';
-import LearningPaths from './components/LearningPaths';
+// import LearningPaths from './components/LearningPaths';
 import Certifications from './components/Certifications';
 import Footer from './components/Footer';
 
@@ -43,7 +43,7 @@ export default function App() {
         { id: 'hero', label: 'Intro' },
         { id: 'about', label: 'About' },
         { id: 'projects', label: 'Projects' },
-        { id: 'learning-paths', label: 'Learning' },
+        // { id: 'learning-paths', label: 'Learning' },
         { id: 'certifications', label: 'Credentials' }
     ];
 
@@ -63,7 +63,7 @@ export default function App() {
                 <HeroParallax config={siteConfig} setProgress={setProgress} />
                 <About config={siteConfig} />
                 <ProjectsGrid config={siteConfig} />
-                <LearningPaths config={siteConfig} />
+                {/* <LearningPaths config={siteConfig} /> */}
                 <Certifications config={siteConfig} />
             </main>
 

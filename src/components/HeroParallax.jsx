@@ -108,7 +108,7 @@ export default function HeroParallax({ config, setProgress }) {
                             <p className="text-accent text-sm md:text-base font-medium tracking-widest uppercase mb-4 opacity-0 animate-fade-in" style={{ animationDelay: '0.2s', animationFillMode: 'forwards' }}>
                                 {hero.introLine}
                             </p>
-                            <h1 className="text-6xl md:text-8xl lg:text-[11rem] font-bold leading-[0.85] tracking-tighter mb-12 uppercase drop-shadow-xl">
+                            <h1 className="text-5xl md:text-7xl lg:text-[7rem] font-bold leading-[0.9] tracking-tighter mb-12 uppercase drop-shadow-xl">
                                 <span className="block text-white opacity-0 animate-fade-in-up" style={{ animationDelay: '0.4s', animationFillMode: 'forwards' }}>{hero.titleLine1}</span>
                                 <span className="block text-transparent bg-clip-text bg-gradient-to-r from-white to-white/60 opacity-0 animate-fade-in-up" style={{ animationDelay: '0.6s', animationFillMode: 'forwards' }}>{hero.titleLine2}</span>
                             </h1>
